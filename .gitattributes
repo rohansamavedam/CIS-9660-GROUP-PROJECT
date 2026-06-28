@@ -1,0 +1,7 @@
+*.py linguist-language=Python
+*.py linguist-detectable=true
+
+*.csv linguist-generated
+*.pdf linguist-documentation
+*.pptx linguist-documentation
+*.png linguist-generated
